@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Reflection | Sanjiv</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background-color: #07111f;
+            background-image:
+                linear-gradient(rgba(83,211,209,0.045) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(83,211,209,0.045) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+
+        .nav-links .active {
+            color: var(--accent);
+        }
+
+        .hero {
+            padding-top: 80px;
+            padding-bottom: 50px;
+            animation: fadeIn 0.9s ease;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 7vw, 5rem);
+            letter-spacing: -2px;
+        }
+
+        .eyebrow {
+            font-family: monospace;
+            color: var(--accent);
+            letter-spacing: 2px;
+            margin-bottom: 18px;
+        }
+
+        .reflection-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px 70px;
+        }
+
+        .reflection-section {
+            position: relative;
+            padding: 30px;
+            margin-bottom: 25px;
+            background: var(--panel);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            transition: border-color 0.3s,
+                        transform 0.3s;
+        }
+
+        .reflection-section:hover {
+            border-color: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .reflection-number {
+            font-family: monospace;
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            color: var(--accent);
+            margin-bottom: 12px;
+        }
+
+        .reflection-section h2 {
+            font-size: 1.6rem;
+            margin-bottom: 16px;
+        }
+
+        .reflection-section p {
+            color: var(--muted);
+            font-size: 1.05rem;
+            line-height: 1.85;
+        }
+
+        .growth-diagram {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            margin: 30px 0 10px;
+        }
+
+        .growth-step {
+            text-align: center;
+            padding: 20px 8px;
+            background: rgba(83,211,209,0.04);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            transition: background 0.3s;
+        }
+
+        .growth-step:hover {
+            background: rgba(83,211,209,0.12);
+        }
+
+        .growth-step span {
+            display: block;
+            font-family: monospace;
+            font-size: 1.5rem;
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+
+        .growth-step h3 {
+            font-size: 0.95rem;
+        }
+
+        .closing-section {
+            text-align: center;
+            padding: 35px 20px;
+            border-top: 1px solid var(--line);
+            margin-top: 40px;
+        }
+
+        .closing-section h2 {
+            margin-bottom: 15px;
+        }
+
+        .closing-section .hero-buttons {
+            justify-content: center;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 820px) {
+
+            .growth-diagram {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .reflection-section {
+                padding: 22px;
+            }
+
+            .hero {
+                padding-top: 50px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="nav-container">
+
+            <a class="brand" href="index.html">
+                SJ<span class="highlight">.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">About Me</a></li>
+                <li><a href="project.html">Capstone Project</a></li>
+                <li><a class="active" href="reflection.html"
+                       aria-current="page">Reflection</a></li>
+            </ul>
+
+        </div>
+
+    </nav>
+
+    <header class="hero">
+
+        <div class="eyebrow">
+            PERSONAL DEVELOPMENT / REFLECTION
+        </div>
+
+        <div class="hero-tag">
+            Learning &bull; Growth &bull; Responsibility
+        </div>
+
+        <h1>
+            Becoming an<br>
+            <span class="highlight">Engineer.</span>
+        </h1>
+
+        <p>
+            Reflecting on my engineering education,
+            the design process, professional responsibility,
+            and my continued development as a future engineer.
+        </p>
+
+    </header>
+
+    <main class="reflection-container">
+
+        <section class="reflection-section">
+
+            <div class="reflection-number">
+                01 / THE DESIGN PROCESS
+            </div>
+
+            <h2>Learning Through Design</h2>
+
+            <p>
+                Throughout this course, I have learned that
+                engineering design is an iterative process
+                rather than a straightforward progression
+                toward a solution. Working on the capstone
+                project has demonstrated the importance of
+                understanding the problem, identifying
+                constraints, evaluating alternatives, and
+                adapting decisions as new information becomes
+                available. I have also recognized that a
+                technically feasible solution must consider
+                practical implementation, stakeholder needs,
+                and broader operational implications.
+            </p>
+
+        </section>
+
+        <section class="reflection-section">
+
+            <div class="reflection-number">
+                02 / ENGINEERING ATTRIBUTES
+            </div>
+
+            <h2>What Makes a Good Engineer?</h2>
+
+            <p>
+                My experience has reinforced the importance
+                of critical thinking, communication,
+                adaptability, and accountability in engineering.
+                Technical knowledge alone is insufficient
+                when addressing complex problems that require
+                collaboration and informed decision-making.
+                I believe an effective engineer must be
+                willing to consider different perspectives,
+                acknowledge uncertainties, and continuously
+                improve their understanding while remaining
+                responsible for the quality of their work.
+            </p>
+
+        </section>
+
+        <section class="reflection-section">
+
+            <div class="reflection-number">
+                03 / PROFESSIONAL RESPONSIBILITY
+            </div>
+
+            <h2>Engineering and Society</h2>
+
+            <p>
+                Working on a water infrastructure project has
+                strengthened my understanding of the
+                responsibilities engineers have toward society.
+                Engineering decisions can directly influence
+                public safety, infrastructure reliability,
+                environmental sustainability, and community
+                well-being. I have learned that improvements
+                in operational efficiency or economic
+                performance should never compromise essential
+                safety requirements. Professional engineers
+                must communicate limitations transparently
+                and ensure that their recommendations are
+                supported by appropriate analysis and sound
+                engineering judgment.
+            </p>
+
+        </section>
+
+        <section class="reflection-section">
+
+            <div class="reflection-number">
+                04 / PERSONAL GROWTH
+            </div>
+
+            <h2>Strengths and Future Development</h2>
+
+            <p>
+                Throughout my engineering education, I have
+                developed strengths in analytical thinking,
+                problem-solving, collaboration, and technical
+                communication. However, I recognize the need
+                to continue developing my confidence when
+                addressing unfamiliar engineering challenges
+                and making decisions with incomplete information.
+                Moving forward, I intend to strengthen my
+                technical abilities through practical
+                experience, seek feedback from experienced
+                professionals, and actively pursue
+                opportunities for continuous learning and
+                professional development.
+            </p>
+
+        </section>
+
+        <section class="reflection-section">
+
+            <div class="reflection-number">
+                CONTINUOUS DEVELOPMENT
+            </div>
+
+            <h2>My Engineering Journey</h2>
+
+            <div class="growth-diagram">
+
+                <div class="growth-step">
+                    <span>01</span>
+                    <h3>Learn</h3>
+                </div>
+
+                <div class="growth-step">
+                    <span>02</span>
+                    <h3>Apply</h3>
+                </div>
+
+                <div class="growth-step">
+                    <span>03</span>
+                    <h3>Reflect</h3>
+                </div>
+
+                <div class="growth-step">
+                    <span>04</span>
+                    <h3>Improve</h3>
+                </div>
+
+            </div>
+
+            <p class="caption">
+                Figure 1. A continuous learning cycle representing
+                my approach to academic and professional
+                engineering development.
+            </p>
+
+        </section>
+
+        <section class="closing-section">
+
+            <h2>
+                Learning today.
+                <span class="highlight">Engineering tomorrow.</span>
+            </h2>
+
+            <div class="hero-buttons">
+
+                <a class="button button-primary"
+                   href="project.html">
+                    Revisit My Capstone
+                </a>
+
+                <a class="button button-secondary"
+                   href="index.html">
+                    Back to About Me
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <p>
+            Sanjiv | Engineering ePortfolio | 2026
+        </p>
+
+        <p>
+            University of British Columbia — Okanagan
+        </p>
+
+    </footer>
+
+</body>
+</html>
