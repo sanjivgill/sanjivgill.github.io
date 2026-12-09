@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Sanjiv | Engineering Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background-color: #07111f;
+            background-image:
+                linear-gradient(rgba(83,211,209,0.045) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(83,211,209,0.045) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+
+        .hero h1 {
+            font-size: clamp(3rem, 7vw, 5.5rem);
+            letter-spacing: -3px;
+        }
+
+        .hero {
+            min-height: 65vh;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: center;
+            animation: fadeIn 0.9s ease;
+        }
+
+        .eyebrow {
+            font-family: monospace;
+            color: var(--accent);
+            letter-spacing: 3px;
+            margin-bottom: 18px;
+        }
+
+        .card {
+            transition: transform 0.25s, border-color 0.25s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
+
+        .nav-links .active {
+            color: var(--accent);
+        }
+
+        .skill {
+            display: inline-block;
+            padding: 8px 14px;
+            margin: 5px;
+            border-radius: 6px;
+            background: rgba(83,211,209,0.07);
+            border: 1px solid var(--line);
+            color: var(--accent);
+            font-size: 0.9rem;
+        }
+
+        .section-number {
+            font-family: monospace;
+            color: var(--accent);
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .hero {
+                animation: none;
+            }
+            .card {
+                transition: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a class="brand" href="index.html">
+                SJ<span class="highlight">.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a class="active" href="index.html">About Me</a></li>
+                <li><a href="project.html">Capstone Project</a></li>
+                <li><a href="reflection.html">Reflection</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+
+        <div class="eyebrow">
+            ENGINEERING / PORTFOLIO / 2026
+        </div>
+
+        <div class="hero-tag">
+            University of British Columbia — Okanagan
+        </div>
+
+        <h1>
+            Hi, I'm<br>
+            <span class="highlight">Sanjiv.</span>
+        </h1>
+
+        <h2 style="margin-bottom: 18px;">
+            Civil Engineering Student
+        </h2>
+
+        <p>
+            Exploring engineering solutions through analytical
+            thinking, collaborative design, and sustainable
+            infrastructure development.
+        </p>
+
+        <div class="hero-buttons">
+            <a class="button button-primary" href="project.html">
+                Explore My Capstone &rarr;
+            </a>
+
+            <a class="button button-secondary" href="#about">
+                More About Me
+            </a>
+        </div>
+
+    </header>
+
+    <main class="container">
+
+        <section class="section" id="about">
+
+            <div class="section-number">01 / INTRODUCTION</div>
+
+            <h2>About Me</h2>
+
+            <p>
+                I am a civil engineering student at the
+                University of British Columbia's Okanagan
+                campus. Throughout my academic journey,
+                I have developed an interest in infrastructure
+                design, engineering analysis, and solving
+                real-world problems.
+            </p>
+
+            <p>
+                My engineering education has provided
+                opportunities to apply theoretical knowledge
+                through technical projects, collaborative
+                design, and practical problem-solving.
+            </p>
+
+        </section>
+
+        <section class="section">
+
+            <div class="section-number">02 / EXPERTISE</div>
+
+            <h2>Technical Skills</h2>
+
+            <div class="skill">ArcGIS Pro</div>
+            <div class="skill">Hydraulic Analysis</div>
+            <div class="skill">Hydrology</div>
+            <div class="skill">Data Analysis</div>
+            <div class="skill">Engineering Design</div>
+            <div class="skill">Technical Reporting</div>
+            <div class="skill">Project Management</div>
+            <div class="skill">Microsoft Excel</div>
+
+        </section>
+
+        <section class="section">
+
+            <div class="section-number">03 / INTERESTS</div>
+
+            <h2>Engineering Interests</h2>
+
+            <div class="grid-2">
+
+                <div class="card">
+                    <h3>Water Infrastructure</h3>
+                    <p>
+                        Water distribution systems, hydraulic
+                        performance, and reliable infrastructure.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Sustainable Design</h3>
+                    <p>
+                        Developing practical solutions that
+                        consider environmental, economic,
+                        and societal impacts.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Engineering Analysis</h3>
+                    <p>
+                        Applying analytical methods and
+                        technical tools to support informed
+                        engineering decisions.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Professional Development</h3>
+                    <p>
+                        Strengthening technical expertise,
+                        communication, and collaboration
+                        through continuous learning.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="section">
+
+            <div class="section-number">04 / SELECTED WORK</div>
+
+            <h2>Featured Projects</h2>
+
+            <div class="grid-2">
+
+                <div class="card">
+                    <h3>Engineering Capstone</h3>
+                    <p>
+                        Exploring water distribution system
+                        performance and peak demand
+                        management strategies.
+                    </p>
+
+                    <a href="project.html">
+                        View project &rarr;
+                    </a>
+                </div>
+
+                <div class="card">
+                    <h3>Mission Creek Watershed Analysis</h3>
+                    <p>
+                        Applying GIS and hydrological analysis
+                        to investigate watershed characteristics
+                        and rainfall-runoff relationships.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="section">
+
+            <div class="section-number">05 / FUTURE DIRECTION</div>
+
+            <h2>Career Aspirations</h2>
+
+            <p>
+                My goal is to continue developing as an
+                engineering professional while contributing
+                to infrastructure projects that prioritize
+                reliability, sustainability, and public safety.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <p>
+            Sanjiv | Engineering ePortfolio | 2026
+        </p>
+
+        <p>
+            University of British Columbia — Okanagan
+        </p>
+
+    </footer>
+
+</body>
+</html>
