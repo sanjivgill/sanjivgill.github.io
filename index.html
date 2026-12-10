@@ -102,6 +102,8 @@ button[hidden] {display:none!important;}
 .road-scene::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(19,20,22,.88) 0%,rgba(19,20,22,.72) 30%,rgba(19,20,22,.35) 59%,rgba(19,20,22,.10) 100%),linear-gradient(0deg,rgba(19,20,22,.58),transparent 23%,transparent 82%,rgba(19,20,22,.18));}
 .road-controls{position:absolute;z-index:4;max-width:calc(100% - 48px);left:clamp(18px,4vw,60px);right:auto;bottom:16px;border:1px solid #666b70;border-radius:5px;background:#1b1d20e6;color:#e5e5e5;backdrop-filter:blur(6px);}
 @media(max-width:820px){.hero.transport-hero{min-height:600px;padding:55px 24px 95px;}.hero-copy h1{font-size:clamp(3.1rem,12vw,5.6rem);}.road-scene{max-width:none;}.road-scene::after{background:linear-gradient(90deg,#151719db,#15171980),linear-gradient(0deg,#151719a6,transparent 30%);}.road-controls{left:24px;right:24px;bottom:17px;}}
+
+.road-controls{max-width:calc(100% - 36px);}
 </style>
 </head>
 <body>
@@ -237,55 +239,56 @@ button[hidden] {display:none!important;}
 <path d="M-70 55H940" fill="none" stroke="#c5a961" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 9" opacity=".52"/>
 <path d="M690 -70V55" fill="none" stroke="#c5a961" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 9" opacity=".52"/>
 <circle cx="1200" cy="505" r="32" fill="none" stroke="#171a1b" stroke-width="23"/><circle cx="1200" cy="505" r="32" fill="none" stroke="#70777a" stroke-width="19"/><circle cx="1200" cy="505" r="32" fill="none" stroke="#383d40" stroke-width="17"/><circle cx="1200" cy="505" r="22" fill="#39443a" stroke="#7e896d" stroke-width="1"/><circle cx="1195" cy="501" r="5" fill="#56664f"/><circle cx="1206" cy="510" r="4" fill="#56664f"/>
-<path d="M540 313H575C700 313 720 425 843 425H940" fill="none" stroke="#171a1b" stroke-width="19" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M540 313H575C700 313 720 425 843 425H940" fill="none" stroke="#72787a" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M540 313H575C700 313 720 425 843 425H940" fill="none" stroke="#3c4144" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M940 425H1025C1145 425 1165 313 1300 313H1370" fill="none" stroke="#171a1b" stroke-width="19" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M940 425H1025C1145 425 1165 313 1300 313H1370" fill="none" stroke="#72787a" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M940 425H1025C1145 425 1165 313 1300 313H1370" fill="none" stroke="#3c4144" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M1370 257H1300C1165 257 1145 145 1025 145H940" fill="none" stroke="#171a1b" stroke-width="19" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M1370 257H1300C1165 257 1145 145 1025 145H940" fill="none" stroke="#72787a" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M1370 257H1300C1165 257 1145 145 1025 145H940" fill="none" stroke="#3c4144" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M940 145H843C720 145 700 257 575 257H540" fill="none" stroke="#171a1b" stroke-width="19" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M940 145H843C720 145 700 257 575 257H540" fill="none" stroke="#72787a" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M940 145H843C720 145 700 257 575 257H540" fill="none" stroke="#3c4144" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M-100 263.5H1540" fill="none" stroke="#16191b" stroke-width="34" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M-100 263.5H1540" fill="none" stroke="#7c8183" stroke-width="30" stroke-linejoin="round" stroke-linecap="round" />
+<!-- Four one-way diamond ramps: right-hand exits and entrances, paired at the arterial terminals. -->
+<path d="M-100 263.5H1540" fill="none" stroke="#171a1b" stroke-width="34" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-100 306.5H1540" fill="none" stroke="#171a1b" stroke-width="34" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M485 313H545C620 313 650 347 700 378S795 425 860 425H940" fill="none" stroke="#171a1b" stroke-width="19" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1395 257H1335C1260 257 1230 223 1180 192S1085 145 1020 145H940" fill="none" stroke="#171a1b" stroke-width="19" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M940 425H1020C1085 425 1130 403 1180 378S1260 313 1335 313H1395" fill="none" stroke="#171a1b" stroke-width="19" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M940 145H860C795 145 750 167 700 192S620 257 545 257H485" fill="none" stroke="#171a1b" stroke-width="19" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-100 263.5H1540" fill="none" stroke="#777f82" stroke-width="30" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-100 306.5H1540" fill="none" stroke="#777f82" stroke-width="30" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M485 313H545C620 313 650 347 700 378S795 425 860 425H940" fill="none" stroke="#777f82" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1395 257H1335C1260 257 1230 223 1180 192S1085 145 1020 145H940" fill="none" stroke="#777f82" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M940 425H1020C1085 425 1130 403 1180 378S1260 313 1335 313H1395" fill="none" stroke="#777f82" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M940 145H860C795 145 750 167 700 192S620 257 545 257H485" fill="none" stroke="#777f82" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
 <path d="M-100 263.5H1540" fill="none" stroke="#393e42" stroke-width="28" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M-100 263.5H1540" fill="none" stroke="#e2e0d8" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="13 13" opacity=".62"/>
-<path d="M-100 306.5H1540" fill="none" stroke="#16191b" stroke-width="34" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M-100 306.5H1540" fill="none" stroke="#7c8183" stroke-width="30" stroke-linejoin="round" stroke-linecap="round" />
 <path d="M-100 306.5H1540" fill="none" stroke="#393e42" stroke-width="28" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M-100 306.5H1540" fill="none" stroke="#e2e0d8" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="13 13" opacity=".62"/>
+<path d="M485 313H545C620 313 650 347 700 378S795 425 860 425H940" fill="none" stroke="#393e42" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1395 257H1335C1260 257 1230 223 1180 192S1085 145 1020 145H940" fill="none" stroke="#393e42" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M940 425H1020C1085 425 1130 403 1180 378S1260 313 1335 313H1395" fill="none" stroke="#393e42" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M940 145H860C795 145 750 167 700 192S620 257 545 257H485" fill="none" stroke="#393e42" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
 <path d="M-100 285H1540" fill="none" stroke="#5b6456" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
 <path d="M-100 279H1540" fill="none" stroke="#b9a15e" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
 <path d="M-100 291H1540" fill="none" stroke="#b9a15e" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-100 263.5H1540" fill="none" stroke="#e2e0d8" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="13 13" opacity=".68"/>
+<path d="M-100 306.5H1540" fill="none" stroke="#e2e0d8" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="13 13" opacity=".68"/>
+<path d="M520 320.5H625" fill="none" stroke="#c9c7bb" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 7" opacity=".70"/>
+<path d="M1250 320.5H1360" fill="none" stroke="#c9c7bb" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 7" opacity=".70"/>
+<path d="M520 249.5H625" fill="none" stroke="#c9c7bb" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 7" opacity=".70"/>
+<path d="M1250 249.5H1360" fill="none" stroke="#c9c7bb" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 7" opacity=".70"/>
 <path d="M940 -100V670" fill="none" stroke="#141719" stroke-width="38" stroke-linejoin="round" stroke-linecap="round" />
 <path d="M940 -100V670" fill="none" stroke="#777f82" stroke-width="34" stroke-linejoin="round" stroke-linecap="round" />
 <path d="M940 -100V670" fill="none" stroke="#3d4246" stroke-width="32" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M940 -100V670" fill="none" stroke="#d1b36d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 9" opacity=".66"/>
+<rect x="910" y="138.5" width="60" height="13" fill="#393e42"/><rect x="910" y="418.5" width="60" height="13" fill="#393e42"/>
+<path d="M940 -100V132" fill="none" stroke="#d1b36d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 9" opacity=".66"/>
+<path d="M940 158V412" fill="none" stroke="#d1b36d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 9" opacity=".66"/>
+<path d="M940 438V670" fill="none" stroke="#d1b36d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 9" opacity=".66"/>
 <path d="M921 239V331M959 239V331" fill="none" stroke="#a3aaad" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
 <path d="M917 239H963M917 331H963" fill="none" stroke="#a3aaad" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M924 42H938M942 68H956" fill="none" stroke="#d2d0c5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" opacity=".55"/>
-<path d="M924 132H938M942 158H956" fill="none" stroke="#d2d0c5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" opacity=".55"/>
-<path d="M924 412H938M942 438H956" fill="none" stroke="#d2d0c5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" opacity=".55"/>
-<path d="M924 492H938M942 518H956" fill="none" stroke="#d2d0c5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" opacity=".55"/>
-<g mask="url(#under-bridge)"><g><rect x="-8.0" y="-3.2" width="16" height="6.4" rx="1.5" fill="#d6d9d7" stroke="#17191a" stroke-width=".65"/><rect x="1" y="-2.35" width="4.3" height="4.7" rx=".6" fill="#262d32"/><rect x="-7.0" y="-2.1" width="1.2" height="1.2" fill="#b66c5e"/><rect x="6.0" y="-2.2" width="1.4" height="1.1" fill="#ece9d8"/><animateMotion path="M-100 300H1540" dur="18s" begin="-2s" repeatCount="indefinite" rotate="auto"/></g></g>
-<g mask="url(#under-bridge)"><g><rect x="-10.0" y="-3.2" width="20" height="6.4" rx="1.5" fill="#c2b49a" stroke="#17191a" stroke-width=".65"/><rect x="1" y="-2.35" width="4.3" height="4.7" rx=".6" fill="#262d32"/><rect x="-9.0" y="-2.1" width="1.2" height="1.2" fill="#b66c5e"/><rect x="8.0" y="-2.2" width="1.4" height="1.1" fill="#ece9d8"/><animateMotion path="M-100 300H1540" dur="18s" begin="-10s" repeatCount="indefinite" rotate="auto"/></g></g>
-<g mask="url(#under-bridge)"><g><rect x="-8.0" y="-3.2" width="16" height="6.4" rx="1.5" fill="#d1a45d" stroke="#17191a" stroke-width=".65"/><rect x="1" y="-2.35" width="4.3" height="4.7" rx=".6" fill="#262d32"/><rect x="-7.0" y="-2.1" width="1.2" height="1.2" fill="#b66c5e"/><rect x="6.0" y="-2.2" width="1.4" height="1.1" fill="#ece9d8"/><animateMotion path="M-100 313H1540" dur="19s" begin="-6s" repeatCount="indefinite" rotate="auto"/></g></g>
-<g mask="url(#under-bridge)"><g><rect x="-8.0" y="-3.2" width="16" height="6.4" rx="1.5" fill="#c3d0d5" stroke="#17191a" stroke-width=".65"/><rect x="1" y="-2.35" width="4.3" height="4.7" rx=".6" fill="#262d32"/><rect x="-7.0" y="-2.1" width="1.2" height="1.2" fill="#b66c5e"/><rect x="6.0" y="-2.2" width="1.4" height="1.1" fill="#ece9d8"/><animateMotion path="M1540 270H-100" dur="18s" begin="-3s" repeatCount="indefinite" rotate="auto"/></g></g>
-<g mask="url(#under-bridge)"><g><rect x="-10.0" y="-3.2" width="20" height="6.4" rx="1.5" fill="#d9d6d0" stroke="#17191a" stroke-width=".65"/><rect x="1" y="-2.35" width="4.3" height="4.7" rx=".6" fill="#262d32"/><rect x="-9.0" y="-2.1" width="1.2" height="1.2" fill="#b66c5e"/><rect x="8.0" y="-2.2" width="1.4" height="1.1" fill="#ece9d8"/><animateMotion path="M1540 270H-100" dur="18s" begin="-11s" repeatCount="indefinite" rotate="auto"/></g></g>
-<g mask="url(#under-bridge)"><g><rect x="-8.0" y="-3.2" width="16" height="6.4" rx="1.5" fill="#a2a9a9" stroke="#17191a" stroke-width=".65"/><rect x="1" y="-2.35" width="4.3" height="4.7" rx=".6" fill="#262d32"/><rect x="-7.0" y="-2.1" width="1.2" height="1.2" fill="#b66c5e"/><rect x="6.0" y="-2.2" width="1.4" height="1.1" fill="#ece9d8"/><animateMotion path="M1540 257H-100" dur="20s" begin="-7s" repeatCount="indefinite" rotate="auto"/></g></g>
-<g><g><rect x="-8.0" y="-3.2" width="16" height="6.4" rx="1.5" fill="#c8c7c1" stroke="#17191a" stroke-width=".65"/><rect x="1" y="-2.35" width="4.3" height="4.7" rx=".6" fill="#262d32"/><rect x="-7.0" y="-2.1" width="1.2" height="1.2" fill="#b66c5e"/><rect x="6.0" y="-2.2" width="1.4" height="1.1" fill="#ece9d8"/><animateMotion path="M933 -100V670" dur="22s" begin="-5s" repeatCount="indefinite" rotate="auto"/></g></g>
-<g><g><rect x="-8.0" y="-3.2" width="16" height="6.4" rx="1.5" fill="#d3a360" stroke="#17191a" stroke-width=".65"/><rect x="1" y="-2.35" width="4.3" height="4.7" rx=".6" fill="#262d32"/><rect x="-7.0" y="-2.1" width="1.2" height="1.2" fill="#b66c5e"/><rect x="6.0" y="-2.2" width="1.4" height="1.1" fill="#ece9d8"/><animateMotion path="M947 670V-100" dur="22s" begin="-14s" repeatCount="indefinite" rotate="auto"/></g></g>
-<g><g><rect x="-8.0" y="-3.2" width="16" height="6.4" rx="1.5" fill="#c4d1d3" stroke="#17191a" stroke-width=".65"/><rect x="1" y="-2.35" width="4.3" height="4.7" rx=".6" fill="#262d32"/><rect x="-7.0" y="-2.1" width="1.2" height="1.2" fill="#b66c5e"/><rect x="6.0" y="-2.2" width="1.4" height="1.1" fill="#ece9d8"/><animateMotion path="M-100 313H575C700 313 720 425 843 425H918Q933 425 933 440V670" dur="28s" begin="-12s" repeatCount="indefinite" rotate="auto"/></g></g>
-<g><g><rect x="-8.0" y="-3.2" width="16" height="6.4" rx="1.5" fill="#c9c8c2" stroke="#17191a" stroke-width=".65"/><rect x="1" y="-2.35" width="4.3" height="4.7" rx=".6" fill="#262d32"/><rect x="-7.0" y="-2.1" width="1.2" height="1.2" fill="#b66c5e"/><rect x="6.0" y="-2.2" width="1.4" height="1.1" fill="#ece9d8"/><animateMotion path="M1540 257H1300C1165 257 1145 145 1025 145H962Q947 145 947 130V-100" dur="27s" begin="-9s" repeatCount="indefinite" rotate="auto"/></g></g>
-<g><g><rect x="-8.0" y="-3.2" width="16" height="6.4" rx="1.5" fill="#d0af72" stroke="#17191a" stroke-width=".65"/><rect x="1" y="-2.35" width="4.3" height="4.7" rx=".6" fill="#262d32"/><rect x="-7.0" y="-2.1" width="1.2" height="1.2" fill="#b66c5e"/><rect x="6.0" y="-2.2" width="1.4" height="1.1" fill="#ece9d8"/><animateMotion path="M947 670V440Q947 425 962 425H1025C1145 425 1165 313 1300 313H1540" dur="28s" begin="-17s" repeatCount="indefinite" rotate="auto"/></g></g>
-<g><g><rect x="-8.0" y="-3.2" width="16" height="6.4" rx="1.5" fill="#aebdc1" stroke="#17191a" stroke-width=".65"/><rect x="1" y="-2.35" width="4.3" height="4.7" rx=".6" fill="#262d32"/><rect x="-7.0" y="-2.1" width="1.2" height="1.2" fill="#b66c5e"/><rect x="6.0" y="-2.2" width="1.4" height="1.1" fill="#ece9d8"/><animateMotion path="M933 -100V130Q933 145 918 145H843C720 145 700 257 575 257H-100" dur="28s" begin="-19s" repeatCount="indefinite" rotate="auto"/></g></g>
-<g><g><rect x="-8.0" y="-3.2" width="16" height="6.4" rx="1.5" fill="#c8d0d3" stroke="#17191a" stroke-width=".65"/><rect x="1" y="-2.35" width="4.3" height="4.7" rx=".6" fill="#262d32"/><rect x="-7.0" y="-2.1" width="1.2" height="1.2" fill="#b66c5e"/><rect x="6.0" y="-2.2" width="1.4" height="1.1" fill="#ece9d8"/><animateMotion path="M-100 511H918Q933 511 933 526V670" dur="29s" begin="-14s" repeatCount="indefinite" rotate="auto"/></g></g>
-<g><g><rect x="-8.0" y="-3.2" width="16" height="6.4" rx="1.5" fill="#d4d0c5" stroke="#17191a" stroke-width=".65"/><rect x="1" y="-2.35" width="4.3" height="4.7" rx=".6" fill="#262d32"/><rect x="-7.0" y="-2.1" width="1.2" height="1.2" fill="#b66c5e"/><rect x="6.0" y="-2.2" width="1.4" height="1.1" fill="#ece9d8"/><animateMotion path="M1540 49H960Q947 49 947 35V-100" dur="23s" begin="-8s" repeatCount="indefinite" rotate="auto"/></g></g>
-<g><g><rect x="-8.0" y="-3.2" width="16" height="6.4" rx="1.5" fill="#b9bdbb" stroke="#17191a" stroke-width=".65"/><rect x="1" y="-2.35" width="4.3" height="4.7" rx=".6" fill="#262d32"/><rect x="-7.0" y="-2.1" width="1.2" height="1.2" fill="#b66c5e"/><rect x="6.0" y="-2.2" width="1.4" height="1.1" fill="#ece9d8"/><animateMotion path="M1540 499H1241Q1232 499 1226 485A32 32 0 0 0 1171 492Q1165 499 1152 499H960Q947 499 947 486V-100" dur="33s" begin="-23s" repeatCount="indefinite" rotate="auto"/></g></g>
-<g id="sports-car" aria-label="Single red sports car"><path d="M-11 -4 L-7 -4.4 -4 -3.9 6 -3.9 10 -3 12 -1.9V1.9L10 3 6 3.9 -4 3.9 -7 4.4 -11 4Z" fill="#f13832" stroke="#101315" stroke-width=".9"/><path d="M-5 -2.9H4L7 -1.9V1.9L4 2.9H-5L-7 1.8V-1.8Z" fill="#252a31"/><path d="M-10 -4.1V4.1" stroke="#101315" stroke-width="2"/><path d="M9 -2.8H10.8M9 2.8H10.8" stroke="#fff4d1" stroke-width="1.25"/><path d="M-10 -2.8V-1.6M-10 1.6V2.8" stroke="#ffb0a0" stroke-width="1.3"/><animateMotion id="sports-motion" path="M-100 313H575C700 313 720 425 843 425H918Q933 425 933 440V496Q933 511 948 511H1150Q1165 511 1174 524A32 32 0 0 0 1226 524Q1235 511 1250 511H1540 M1540 257H1300C1165 257 1145 145 1025 145H962Q947 145 947 130V76Q947 61 962 61H1540 M947 670V165Q947 145 927 145H843C720 145 700 257 575 257H-100" dur="35s" begin="-4s" repeatCount="indefinite" rotate="auto"/></g>
+<path d="M908 419V431" fill="none" stroke="#e1ded1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity=".78"/>
+<path d="M972 139V151" fill="none" stroke="#e1ded1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity=".78"/>
+<path d="M924 130H936" fill="none" stroke="#e1ded1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity=".78"/>
+<path d="M944 160H956" fill="none" stroke="#e1ded1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity=".78"/>
+<path d="M924 410H936" fill="none" stroke="#e1ded1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity=".78"/>
+<path d="M944 440H956" fill="none" stroke="#e1ded1" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity=".78"/>
+<g transform="translate(752 402) rotate(24)" fill="none" stroke="#deded3" stroke-width="1.25" opacity=".8"><path d="M-9 0H8M3 -3L8 0 3 3"/></g>
+<g transform="translate(1120 405) rotate(-24)" fill="none" stroke="#deded3" stroke-width="1.25" opacity=".8"><path d="M-9 0H8M3 -3L8 0 3 3"/></g>
+<g transform="translate(1128 171) rotate(204)" fill="none" stroke="#deded3" stroke-width="1.25" opacity=".8"><path d="M-9 0H8M3 -3L8 0 3 3"/></g>
+<g transform="translate(756 166) rotate(156)" fill="none" stroke="#deded3" stroke-width="1.25" opacity=".8"><path d="M-9 0H8M3 -3L8 0 3 3"/></g>
+<defs><path id="traffic-route-eOuter" d="M-100 313H1540"/><path id="traffic-route-eInner" d="M-100 300H1540"/><path id="traffic-route-wOuter" d="M1540 257H-100"/><path id="traffic-route-wInner" d="M1540 270H-100"/><path id="traffic-route-south" d="M933 -100V670"/><path id="traffic-route-north" d="M947 670V-100"/><path id="traffic-route-exitE" d="M-100 313H545C620 313 650 347 700 378S795 425 860 425H918Q933 425 933 440V670"/><path id="traffic-route-entryE" d="M947 670V440Q947 425 962 425H1020C1085 425 1130 403 1180 378S1260 313 1335 313H1540"/><path id="traffic-route-exitW" d="M1540 257H1335C1260 257 1230 223 1180 192S1085 145 1020 145H962Q947 145 947 130V-100"/><path id="traffic-route-entryW" d="M933 -100V130Q933 145 918 145H860C795 145 750 167 700 192S620 257 545 257H-100"/><path id="traffic-route-localE" d="M-100 511H918Q933 511 933 526V670"/><path id="traffic-route-localW" d="M1540 49H962Q947 49 947 34V-100"/><path id="traffic-route-roundabout" d="M1540 499H1248Q1232 499 1227.7 489A32 32 0 0 0 1172.3 489Q1168 499 1152 499H962Q947 499 947 484V-100"/></defs>
+<g id="traffic-vehicles"/>
+<g id="sports-car" aria-label="Single red sports car"><path d="M-11 -4 L-7 -4.4 -4 -3.9 6 -3.9 10 -3 12 -1.9V1.9L10 3 6 3.9 -4 3.9 -7 4.4 -11 4Z" fill="#f13832" stroke="#101315" stroke-width=".9"/><path d="M-5 -2.9H4L7 -1.9V1.9L4 2.9H-5L-7 1.8V-1.8Z" fill="#252a31"/><path d="M-10 -4.1V4.1" stroke="#101315" stroke-width="2"/><path d="M9 -2.8H10.8M9 2.8H10.8" stroke="#fff4d1" stroke-width="1.25"/><path d="M-10 -2.8V-1.6M-10 1.6V2.8" stroke="#ffb0a0" stroke-width="1.3"/></g>
 </svg><div class="road-controls"><span>Conceptual road network</span><button aria-pressed="false" class="ui-button" id="road-toggle" type="button">Pause animation</button></div></div></header>
 <main class="container">
 <!-- Draft text based on your supplied information. Revise the wording in your own voice before submission. -->
@@ -410,9 +413,80 @@ button[hidden] {display:none!important;}
 <script>
 (function(){
  const road=document.getElementById('road-animation'), pause=document.getElementById('road-toggle');
+ const NS='http://www.w3.org/2000/svg';
  let paused=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
- function roadState(){ if(paused) road.pauseAnimations(); else road.unpauseAnimations(); pause.textContent=paused?'Play animation':'Pause animation';pause.setAttribute('aria-pressed',String(paused)); }
- if(typeof road.pauseAnimations==='function'){roadState();pause.addEventListener('click',()=>{paused=!paused;roadState();});} else {pause.hidden=true;}
+ const routes={};
+ for(const name of ['eOuter','eInner','wOuter','wInner','south','north','exitE','entryE','exitW','entryW','localE','localW','roundabout']){
+  const path=document.getElementById('traffic-route-'+name);routes[name]={path,len:path.getTotalLength()};
+ }
+ const cars=[], group=document.getElementById('traffic-vehicles');
+ function normalCar(route,progress,speed,color,len=16){
+  const el=document.createElementNS(NS,'g');el.innerHTML=`<rect x="${-len/2}" y="-3.2" width="${len}" height="6.4" rx="1.5" fill="${color}" stroke="#151719" stroke-width=".65"/><rect x="0" y="-2.25" width="4.5" height="4.5" rx=".7" fill="#262d32"/><path d="M${-len/2+1} -2V2" stroke="#b87965" stroke-width=".9"/><path d="M${len/2-1} -2V2" stroke="#e9e4d2" stroke-width=".9"/>`;group.append(el);
+  cars.push({el,route,s:progress,speed,cruise:speed,len,width:6.4,red:false});
+ }
+ normalCar('eOuter',260,61,'#c8ced0',19);normalCar('eOuter',980,61,'#c2b49a',20);normalCar('eInner',550,72,'#b7c8cc');normalCar('eInner',1360,72,'#d0ac6d');
+ normalCar('wOuter',390,60,'#d1d4cd');normalCar('wOuter',1110,60,'#bcb4a7',20);normalCar('wOuter',1480,60,'#a9bbbf');normalCar('wInner',760,71,'#9caeb2');
+ normalCar('south',170,36,'#b8c6c8');normalCar('north',230,37,'#d2ad71');
+ normalCar('exitE',750,46,'#d6d9d7');normalCar('entryE',260,46,'#c2c9cc');normalCar('exitW',840,46,'#b7b6a9');normalCar('entryW',480,46,'#afbabf');
+ normalCar('localE',210,36,'#c9c8bf');normalCar('localW',360,35,'#a5b5b9');normalCar('roundabout',340,32,'#d2c5a6');
+ const red={el:document.getElementById('sports-car'),route:'eOuter',s:800,speed:104,cruise:113,len:24,width:8.8,red:true,trip:0,laneY:313,targetY:313,cool:0};
+ const itinerary=['eOuter','wOuter','exitE','entryE','eOuter','wOuter','exitW','entryW']; cars.push(red);
+ function highway(c){return /^[ew](Outer|Inner)$/.test(c.route);}
+ function position(c,s=c.s,y=c.laneY){
+  const r=routes[c.route],q=r.path.getPointAtLength(Math.max(0,Math.min(s,r.len))),p=r.path.getPointAtLength(Math.max(0,s-0.8)),n=r.path.getPointAtLength(Math.min(r.len,s+0.8));
+  let angle=Math.atan2(n.y-p.y,n.x-p.x);let yy=c.red&&highway(c)?y:q.y;
+  
+  // The red car's heading is simply the lane tangent with a small steering angle.
+  if(c.red&&highway(c)) angle=(c.route[0]==='e'?0:Math.PI)+Math.atan2((c.targetY-y)*1.1,Math.max(45,c.speed))*(c.route[0]==='e'?1:-1);
+  const lower=Math.abs(yy-285)>10 && (Math.abs(yy-306.5)<14||Math.abs(yy-263.5)<14) && Math.abs(Math.cos(angle))>.85;
+  return {x:q.x,y:yy,angle,lower};
+ }
+ // Rectangle collision check with the actual orientation, so side-by-side cars in separate lanes can pass.
+ function overlaps(c,a,o,b,margin=1.1){
+  if(Math.abs(a.x-b.x)>40||Math.abs(a.y-b.y)>40)return false;
+  if(a.lower!==b.lower && a.x>910&&a.x<970&&b.x>910&&b.x<970)return false;
+  const axes=[[Math.cos(a.angle),Math.sin(a.angle)],[-Math.sin(a.angle),Math.cos(a.angle)],[Math.cos(b.angle),Math.sin(b.angle)],[-Math.sin(b.angle),Math.cos(b.angle)]];
+  const [u,v,w,z]=axes, dot=(x,y)=>x[0]*y[0]+x[1]*y[1], delta=[b.x-a.x,b.y-a.y];
+  return axes.every(ax=>Math.abs(dot(delta,ax)) < (c.len/2+margin)*Math.abs(dot(u,ax))+(c.width/2+margin)*Math.abs(dot(v,ax))+(o.len/2+margin)*Math.abs(dot(w,ax))+(o.width/2+margin)*Math.abs(dot(z,ax)));
+ }
+ function render(c){const p=position(c);c.pos=p;c.el.setAttribute('transform',`translate(${p.x} ${p.y}) rotate(${p.angle*180/Math.PI})`);c.el.setAttribute('opacity',p.lower&&p.x>911-c.len/2&&p.x<969+c.len/2?'0':'1');}
+ cars.forEach(render);
+ function gapInLane(c,y){const dir=c.route[0]==='e'?1:-1;let ahead=Infinity,behind=Infinity;for(const o of cars){if(o===c)continue;const p=o.pos;if(Math.abs(p.y-y)>7||Math.cos(p.angle)*dir<.8)continue;const d=(p.x-c.pos.x)*dir;if(d>=0)ahead=Math.min(ahead,d-(c.len+o.len)/2);else behind=Math.min(behind,-d-(c.len+o.len)/2);}return {ahead,behind};}
+ function setNextRoute(c){if(c.red){c.trip=(c.trip+1)%itinerary.length;c.route=itinerary[c.trip];c.laneY=c.route[0]==='w'?257:313;c.targetY=c.laneY;c.cool=0;}c.s=0;c.speed=Math.min(c.cruise,65);}
+ function update(c,dt){
+  if(c.s>=routes[c.route].len-.01){const old={route:c.route,s:c.s,trip:c.trip,laneY:c.laneY,targetY:c.targetY,speed:c.speed,cool:c.cool};setNextRoute(c);const start=position(c);if(cars.some(o=>o!==c&&overlaps(c,start,o,o.pos,4))){Object.assign(c,old);return;}render(c);}
+  let desired=c.red&&!highway(c)&&!c.pos.lower?60:c.cruise, nextY=c.laneY; c.cool=Math.max(0,(c.cool||0)-dt);
+  if(c.red&&highway(c)){
+   const east=c.route[0]==='e', outer=east?313:257, inner=east?300:270;
+   const current=Math.abs(c.laneY-outer)<Math.abs(c.laneY-inner)?outer:inner;
+   const changing=Math.abs(c.targetY-c.laneY)>.15;
+   const gap=gapInLane(c,current), alt=current===outer?inner:outer, other=gapInLane(c,alt);
+   // Pass in the inside lane when there is sufficient room; return to the outer lane after passing.
+   if(!changing&&!c.cool&&c.pos.x>0&&c.pos.x<1440){
+    if(gap.ahead<125 && other.ahead>Math.max(52,gap.ahead+15)&&other.behind>48){c.targetY=alt;c.cool=1.35;road.dataset.laneChanges=String(+(road.dataset.laneChanges||0)+1);}
+    else if(current===inner&&gap.ahead>115&&other.ahead>125&&other.behind>65){c.targetY=outer;c.cool=1.35;road.dataset.laneChanges=String(+(road.dataset.laneChanges||0)+1);}
+   }
+   const dy=c.targetY-c.laneY;nextY=c.laneY+Math.sign(dy)*Math.min(Math.abs(dy),15*dt);
+  }
+  // Adjust speed to nearby leading traffic, including traffic entering a shared ramp or lane.
+  const a=c.pos,ux=Math.cos(a.angle),uy=Math.sin(a.angle);
+  for(const o of cars){if(o===c)continue;const b=o.pos;const dx=b.x-a.x,dy=b.y-a.y,forward=dx*ux+dy*uy,side=Math.abs(-dx*uy+dy*ux);
+   if(forward>0&&forward<90&&side<6.5&&Math.cos(b.angle-a.angle)>.65){const clearance=forward-(c.len+o.len)/2;desired=Math.min(desired,Math.max(0,o.speed+(clearance-22)*1.6));}
+  }
+  const rate=desired<c.speed?170:60;c.speed+=Math.sign(desired-c.speed)*Math.min(Math.abs(desired-c.speed),rate*dt);
+  const step=Math.min(routes[c.route].len-c.s,c.speed*dt);let moved=false;
+  for(const fraction of [1,.5,.15,0]){const ns=c.s+step*fraction,np=position(c,ns,nextY);if(!cars.some(o=>o!==c&&overlaps(c,np,o,o.pos))){c.s=ns;c.laneY=nextY;render(c);if(fraction<.5)c.speed=Math.min(c.speed,10);moved=true;break;}}
+  if(!moved)c.speed=0;
+ }
+ function tick(dt){for(const c of cars)update(c,dt);}
+ // Clear initial conflicts if the scene begins with cars sharing a junction; move the later car behind it.
+ for(let i=0;i<cars.length;i++){const c=cars[i];for(let j=0;j<80&&cars.slice(0,i).some(o=>overlaps(c,c.pos,o,o.pos));j++){c.s=Math.max(0,c.s-25);render(c);}}
+ function roadState(){pause.textContent=paused?'Play animation':'Pause animation';pause.setAttribute('aria-pressed',String(paused));}
+ pause.addEventListener('click',()=>{paused=!paused;roadState();});roadState();
+ let last=performance.now();function frame(now){const dt=Math.min(.045,Math.max(0,(now-last)/1000));last=now;if(!paused)tick(dt);requestAnimationFrame(frame);}requestAnimationFrame(frame);
+ // Testing hooks are attached to the scene only, for inspecting the animation locally.
+ road.trafficSnapshot=()=>cars.map(c=>({route:c.route,s:c.s,x:c.pos.x,y:c.pos.y,red:c.red,speed:c.speed,targetY:c.targetY}));
+ road.trafficStep=(seconds)=>{let maxOverlaps=0;const visited=new Set();for(let t=0;t<seconds;t+=.025){tick(.025);visited.add(red.route);maxOverlaps=Math.max(maxOverlaps,cars.reduce((n,c,i)=>n+cars.slice(i+1).filter(o=>overlaps(c,c.pos,o,o.pos,0)).length,0));}return {laneChanges:+(road.dataset.laneChanges||0),overlaps:maxOverlaps,visited:[...visited],cars:road.trafficSnapshot()};};
  let tower='monopole', part='antenna';
  const model=document.getElementById('tower-model');
  const towerBtns=[...document.querySelectorAll('button[data-tower]')], partBtns=[...document.querySelectorAll('button[data-part]')];
