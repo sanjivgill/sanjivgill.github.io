@@ -523,6 +523,204 @@
 
         </section>
 
+<section class="section">
+
+    <div class="section-number">
+        INTERACTIVE / ENGINEERING DEMONSTRATION
+    </div>
+
+    <h2>Reservoir Storage Simulation</h2>
+
+    <p>
+        Adjust water demand to explore its impact
+        on reservoir storage over a four-hour period.
+    </p>
+
+    <div class="grid-2">
+
+        <div class="card" style="text-align:center;">
+
+            <div style="
+                height:240px;
+                width:180px;
+                margin:20px auto;
+                position:relative;
+                border:2px solid #a9bbcf;
+                border-radius:8px;
+                overflow:hidden;
+                background:#07111f;">
+
+                <div id="reservoirWater" style="
+                    position:absolute;
+                    bottom:0;
+                    width:100%;
+                    height:50%;
+                    background:linear-gradient(
+                        #53d3d1,#1a8f9d);
+                    transition:height 0.4s ease;">
+                </div>
+
+                <div style="
+                    position:absolute;
+                    bottom:30%;
+                    width:100%;
+                    border-top:2px dashed #f7b267;
+                    text-align:center;
+                    color:#ffffff;
+                    font-size:11px;">
+                    MINIMUM STORAGE
+                </div>
+
+                <div id="storagePercent" style="
+                    position:absolute;
+                    top:40%;
+                    width:100%;
+                    font-size:2rem;
+                    font-weight:bold;
+                    color:white;">
+                    50%
+                </div>
+
+            </div>
+
+            <p>Reservoir capacity: 1,000 m³</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Simulation Parameters</h3>
+
+            <p>Initial storage: 700 m³</p>
+            <p>Constant inflow: 100 m³/h</p>
+            <p>Simulation duration: 4 hours</p>
+
+            <label for="demandSlider">
+                Water demand:
+                <strong id="demandValue"
+                        class="highlight">
+                    150 m³/h
+                </strong>
+            </label>
+
+            <input type="range"
+                   id="demandSlider"
+                   min="50"
+                   max="250"
+                   step="10"
+                   value="150"
+                   style="
+                       width:100%;
+                       margin:20px 0;
+                       accent-color:#53d3d1;">
+
+            <h3>Final Reservoir Storage</h3>
+
+            <div id="storageValue" style="
+                font-size:2.4rem;
+                font-weight:bold;
+                color:#53d3d1;">
+                500 m³
+            </div>
+
+            <p id="storageStatus"
+               role="status"
+               style="margin-top:15px;
+                      color:#53d3d1;">
+                Above minimum storage threshold
+            </p>
+
+        </div>
+
+    </div>
+
+    <p class="caption">
+        Figure 2. Interactive demonstration of the
+        relationship between water demand and reservoir
+        storage using a simplified volumetric water
+        balance. All values are hypothetical and do
+        not represent actual project data.
+    </p>
+
+    <script>
+        (function () {
+
+            const slider =
+                document.getElementById("demandSlider");
+
+            function updateReservoir() {
+
+                const demand = Number(slider.value);
+                const capacity = 1000;
+                const initialStorage = 700;
+                const inflow = 100;
+                const duration = 4;
+                const minimumStorage = 300;
+
+                const storage =
+                    initialStorage +
+                    (inflow - demand) * duration;
+
+                const percentage =
+                    storage / capacity * 100;
+
+                document.getElementById(
+                    "demandValue"
+                ).textContent = demand + " m³/h";
+
+                document.getElementById(
+                    "reservoirWater"
+                ).style.height = percentage + "%";
+
+                document.getElementById(
+                    "storagePercent"
+                ).textContent = percentage + "%";
+
+                document.getElementById(
+                    "storageValue"
+                ).textContent = storage + " m³";
+
+                const status =
+                    document.getElementById(
+                        "storageStatus"
+                    );
+
+                if (storage < minimumStorage) {
+
+                    status.textContent =
+                        "Warning: Below minimum storage";
+
+                    status.style.color = "#ff8b8b";
+
+                } else if (storage === minimumStorage) {
+
+                    status.textContent =
+                        "At minimum storage threshold";
+
+                    status.style.color = "#f7b267";
+
+                } else {
+
+                    status.textContent =
+                        "Above minimum storage threshold";
+
+                    status.style.color = "#53d3d1";
+
+                }
+
+            }
+
+            slider.addEventListener(
+                "input", updateReservoir
+            );
+
+            updateReservoir();
+
+        })();
+    </script>
+
+</section>
+
         <section class="section">
 
             <div class="section-number">02 / DESIGN OBJECTIVES</div>
